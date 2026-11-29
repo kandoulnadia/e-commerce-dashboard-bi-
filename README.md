@@ -24,7 +24,7 @@ High e-commerce sales volume often masks logistical bottlenecks that erode custo
 
 ### 1. Executive Commercial Overview
 *Tracks total GMV, net revenue, average order value (AOV), and top-performing product categories.*
-![Executive Overview](assets/page1_executive_overview.png)
+![Executive Overview](pagelin.png)
 
 ### 2. Supply Chain & OTIF Performance
 *Analyzes On-Time In-Full (OTIF %) rates across states and carriers, highlighting the direct correlation between late deliveries and 1-star customer reviews.*
